@@ -6254,3 +6254,13 @@
 {"ts": "2026-11-30T18:49:21Z", "ticker": "WWD", "dir": 1, "exit": "time", "ret": 2.448, "alpha": 0.111, "cost": 0.16, "long_win": true, "sig": "unknown|filing+news+social|rates_up|risk_off|growth_up"}
 {"ts": "2026-11-30T19:06:52Z", "ticker": "BULL", "dir": 1, "exit": "time", "ret": 0.016, "alpha": -2.29, "cost": 0.4, "long_win": false, "sig": "earnings_beat|news+social|rates_up|risk_off|growth_up"}
 {"ts": "2026-11-30T19:08:56Z", "ticker": "AAPL", "dir": 1, "exit": "time", "ret": 1.597, "alpha": 0.056, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T14:35:56Z", "ticker": "RIOT", "dir": 1, "exit": "target", "ret": 12.037, "alpha": 11.04, "cost": 0.16, "long_win": true, "sig": "activist_stake|news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T14:41:39Z", "ticker": "MRK", "dir": 1, "exit": "time", "ret": 5.092, "alpha": 2.781, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T15:20:21Z", "ticker": "PCVX", "dir": 1, "exit": "stop", "ret": -10.596, "alpha": -10.588, "cost": 0.16, "long_win": false, "sig": "fda_approval|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T15:25:57Z", "ticker": "UNIT", "dir": 1, "exit": "stop", "ret": -6.643, "alpha": -6.634, "cost": 0.4, "long_win": false, "sig": "mna_target|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T16:14:22Z", "ticker": "MTZ", "dir": 1, "exit": "target", "ret": 8.944, "alpha": 7.893, "cost": 0.16, "long_win": true, "sig": "mna_target|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T16:47:20Z", "ticker": "FRVO", "dir": 1, "exit": "target", "ret": 12.261, "alpha": 11.41, "cost": 0.16, "long_win": true, "sig": "unknown|news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T17:25:37Z", "ticker": "RGTI", "dir": 1, "exit": "target", "ret": 11.985, "alpha": 11.235, "cost": 0.16, "long_win": true, "sig": "unknown|filing+news|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T18:20:13Z", "ticker": "JEM", "dir": 1, "exit": "target", "ret": 38.499, "alpha": 38.393, "cost": 0.16, "long_win": true, "sig": "mna_target|news+regulatory|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T18:46:43Z", "ticker": "TMC", "dir": 1, "exit": "target", "ret": 18.157, "alpha": 15.809, "cost": 0.4, "long_win": true, "sig": "insider_cluster|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-01T20:18:32Z", "ticker": "CTRN", "dir": 1, "exit": "stop", "ret": -8.48, "alpha": -9.466, "cost": 0.4, "long_win": false, "sig": "unknown|filing+news|rates_up|risk_off|growth_up"}
