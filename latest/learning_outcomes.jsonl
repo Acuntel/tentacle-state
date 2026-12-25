@@ -7044,3 +7044,17 @@
 {"ts": "2026-12-23T20:38:11Z", "ticker": "CINF", "dir": 1, "exit": "time", "ret": -0.031, "alpha": -0.838, "cost": 0.16, "long_win": false, "sig": "unknown|filing+news+social|rates_up|risk_off|growth_up"}
 {"ts": "2026-12-23T20:49:57Z", "ticker": "BDX", "dir": 1, "exit": "time", "ret": 1.161, "alpha": -4.581, "cost": 0.16, "long_win": false, "sig": "index_inclusion|news+social|rates_up|risk_off|growth_up"}
 {"ts": "2026-12-23T20:53:42Z", "ticker": "HOOD", "dir": 1, "exit": "time", "ret": 2.935, "alpha": 2.061, "cost": 0.06, "long_win": true, "sig": "earnings_beat|filing+news|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T14:30:22Z", "ticker": "COIN", "dir": 1, "exit": "target", "ret": 10.148, "alpha": 7.397, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news+onchain|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T14:30:23Z", "ticker": "FSCO", "dir": 1, "exit": "time", "ret": 1.938, "alpha": 0.689, "cost": 0.8, "long_win": true, "sig": "unknown|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T14:31:28Z", "ticker": "NXPI", "dir": 1, "exit": "time", "ret": 2.764, "alpha": -0.074, "cost": 0.06, "long_win": false, "sig": "index_inclusion|filing+news|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T14:31:59Z", "ticker": "SRPT", "dir": 1, "exit": "time", "ret": 0.292, "alpha": -0.62, "cost": 0.4, "long_win": false, "sig": "fda_approval|filing+news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T14:32:52Z", "ticker": "PFE", "dir": 1, "exit": "time", "ret": 3.511, "alpha": 2.599, "cost": 0.06, "long_win": true, "sig": "fda_approval|news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T14:35:48Z", "ticker": "ATER", "dir": 1, "exit": "stop", "ret": -12.449, "alpha": -13.35, "cost": 0.8, "long_win": false, "sig": "unknown|news+regulatory|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T14:39:25Z", "ticker": "BKR", "dir": 1, "exit": "time", "ret": 4.539, "alpha": -1.612, "cost": 0.16, "long_win": false, "sig": "mna_target|filing+news|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T14:46:13Z", "ticker": "GIS", "dir": 1, "exit": "time", "ret": -0.731, "alpha": -3.738, "cost": 0.16, "long_win": false, "sig": "index_inclusion|filing+news+social|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T15:07:30Z", "ticker": "MSTR", "dir": 1, "exit": "target", "ret": 10.278, "alpha": 9.099, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news+onchain|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T15:39:07Z", "ticker": "ASTS", "dir": 1, "exit": "stop", "ret": -8.358, "alpha": -10.06, "cost": 0.06, "long_win": false, "sig": "unknown|news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T16:48:08Z", "ticker": "SANA", "dir": 1, "exit": "time", "ret": 4.534, "alpha": 3.118, "cost": 0.4, "long_win": true, "sig": "fda_approval|filing+news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T17:08:06Z", "ticker": "IEP", "dir": 1, "exit": "target", "ret": 12.088, "alpha": 12.076, "cost": 0.8, "long_win": true, "sig": "activist_stake|news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-24T17:29:43Z", "ticker": "ABBV", "dir": 1, "exit": "time", "ret": 1.4, "alpha": -5.09, "cost": 0.06, "long_win": false, "sig": "mna_target|news|rates_up|risk_off|growth_up"}
+{"ts": "2026-12-24T17:45:23Z", "ticker": "AWK", "dir": 1, "exit": "time", "ret": -3.989, "alpha": -10.316, "cost": 0.16, "long_win": false, "sig": "mna_target|news+social|rates_up|risk_off|growth_up"}
