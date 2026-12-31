@@ -7227,3 +7227,13 @@
 {"ts": "2026-12-29T18:27:25Z", "ticker": "EOG", "dir": 1, "exit": "time", "ret": 2.369, "alpha": 1.429, "cost": 0.16, "long_win": true, "sig": "index_inclusion|filing+news+social|rates_up|risk_on|growth_up"}
 {"ts": "2026-12-29T20:26:09Z", "ticker": "KO", "dir": 1, "exit": "time", "ret": 1.342, "alpha": 0.317, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news+social|rates_up|risk_on|growth_up"}
 {"ts": "2026-12-29T20:55:27Z", "ticker": "SECZ", "dir": 1, "exit": "stop", "ret": -8.4, "alpha": -8.513, "cost": 0.4, "long_win": false, "sig": "unknown|filing+news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T14:32:44Z", "ticker": "JPM", "dir": 1, "exit": "time", "ret": 1.005, "alpha": 0.714, "cost": 0.06, "long_win": true, "sig": "index_inclusion|filing+news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T14:36:48Z", "ticker": "C", "dir": 1, "exit": "time", "ret": 0.383, "alpha": 0.092, "cost": 0.16, "long_win": true, "sig": "index_inclusion|filing+news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:11:48Z", "ticker": "MS", "dir": 1, "exit": "time", "ret": -0.456, "alpha": -0.644, "cost": 0.16, "long_win": false, "sig": "index_inclusion|news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:11:49Z", "ticker": "DFLI", "dir": 1, "exit": "target", "ret": 25.385, "alpha": 25.415, "cost": 0.4, "long_win": true, "sig": "mna_target|news+regulatory|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:32:46Z", "ticker": "LULU", "dir": 1, "exit": "time", "ret": 6.39, "alpha": 6.366, "cost": 0.16, "long_win": true, "sig": "index_inclusion|news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:37:01Z", "ticker": "FRMI", "dir": 1, "exit": "stop", "ret": -8.937, "alpha": -8.558, "cost": 0.4, "long_win": false, "sig": "activist_stake|filing+news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:54:11Z", "ticker": "NOW", "dir": 1, "exit": "time", "ret": 4.88, "alpha": 4.988, "cost": 0.06, "long_win": true, "sig": "index_inclusion|news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T15:54:39Z", "ticker": "BFC", "dir": 1, "exit": "stop", "ret": -12.976, "alpha": -17.63, "cost": 0.8, "long_win": false, "sig": "insider_cluster|filing+news|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T16:41:03Z", "ticker": "AFL", "dir": 1, "exit": "time", "ret": 1.264, "alpha": 1.629, "cost": 0.16, "long_win": true, "sig": "index_inclusion|filing+news+social|rates_up|risk_on|growth_up"}
+{"ts": "2026-12-30T19:20:35Z", "ticker": "CRWV", "dir": 1, "exit": "stop", "ret": -6.094, "alpha": -4.697, "cost": 0.06, "long_win": false, "sig": "index_inclusion|news+social|rates_up|risk_on|growth_up"}
